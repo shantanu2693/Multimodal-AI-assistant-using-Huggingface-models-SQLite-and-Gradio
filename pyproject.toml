@@ -1,0 +1,24 @@
+[project]
+name = "multimodal-ai-assistant-using-huggingface-models-sqlite-and-gradio"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shantanu Sharma", email = "shantanu24sharma@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "accelerate>=1.16.0",
+    "dotenv>=0.9.9",
+    "gradio>=6.34.0",
+    "huggingface>=0.0.1",
+    "torch>=2.16.0",
+    "transformers>=5.27.1",
+]
+
+[project.scripts]
+multimodal-ai-assistant-using-huggingface-models-sqlite-and-gradio = "multimodal_ai_assistant_using_huggingface_models_sqlite_and_gradio:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
